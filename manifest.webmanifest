@@ -1,0 +1,9 @@
+{
+  "name": "VAULT — Lee Edition",
+  "short_name": "VAULT",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#171b16",
+  "theme_color": "#171b16",
+  "description": "A private personal finance and budgeting app."
+}
